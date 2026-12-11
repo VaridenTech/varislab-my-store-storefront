@@ -1,0 +1,42 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans:
+    -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue',
+    Arial, sans-serif;
+
+  --color-primary: #0d6efd;
+  --color-primary-hover: #338dff;
+  --color-text: #212529;
+  --color-text-muted: #777777;
+  --color-surface-muted: #f5f5f5;
+  --color-surface-subtle: #f8f8f8;
+  --color-surface-card: #f8f8f8;
+  --color-border: #eeeeee;
+  --color-rating-track: #eaecef;
+  --color-footer: #212121;
+  --color-star: #ffa200;
+  --color-danger: #ff4136;
+  --color-review-high: #28a745;
+  --color-review-mid: #ffc107;
+  --color-review-low: #dc3545;
+  --color-countdown-surface: #f5f8ff;
+
+  --text-page-title: 2rem;
+}
+
+@layer base {
+  body {
+    @apply bg-white font-sans text-text;
+  }
+}
+
+@keyframes spinner-rotate {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@utility animate-spinner {
+  animation: spinner-rotate 0.8s linear infinite;
+}
